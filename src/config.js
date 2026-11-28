@@ -95,6 +95,7 @@ export const config = {
     { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
     { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
     { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
+     { src: "https://i.imgur.com/GmQC0ws.jpeg", caption: "" },
 
     
   ],
