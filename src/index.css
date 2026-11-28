@@ -1,0 +1,649 @@
+
+/* ============================================
+   BIRTHDAY TEMPLATE — LAVENDER & ROSE THEME
+   ============================================ */
+
+:root {
+  --color-bg: #fcf7ff;
+  --color-bg-deep: #f0e5ff;
+  --color-primary: #9563c7;
+  --color-primary-soft: #c6a5ed;
+  --color-primary-pale: #eadcfb;
+  --color-accent: #d94f91;
+  --color-accent-soft: #f8d4e7;
+  --color-text: #34203f;
+  --color-text-muted: #806b89;
+  --color-white: #ffffff;
+  --color-border: rgba(149, 99, 199, 0.22);
+
+  --gradient-hero: linear-gradient(
+    135deg,
+    #eee2ff 0%,
+    #f9e2f0 48%,
+    #fff3f8 100%
+  );
+
+  --gradient-card: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.94),
+    rgba(244, 226, 250, 0.72)
+  );
+
+  --gradient-overlay: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(52, 32, 63, 0.6) 100%
+  );
+
+  --font-display: 'Cormorant Garamond', serif;
+  --font-script: 'Pinyon Script', cursive;
+  --font-body: 'DM Sans', sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 40px;
+
+  --shadow-soft: 0 4px 24px rgba(149, 99, 199, 0.13);
+  --shadow-card: 0 12px 40px rgba(149, 99, 199, 0.18);
+}
+
+/* Global reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  min-height: 100%;
+  background: #fcf7ff;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--gradient-hero);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  outline: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-soft);
+  border-radius: 2px;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-border);
+}
+
+/* ============================================
+   GENERAL ANIMATIONS
+   ============================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatUp {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.7s ease both;
+}
+
+.animate-float {
+  animation: floatUp 4s ease-in-out infinite;
+}
+
+/* ============================================
+   HOMEPAGE
+   ============================================ */
+
+.home-page {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
+  padding: clamp(48px, 8vh, 90px) 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(255, 255, 255, 0.75), transparent 38%),
+    radial-gradient(ellipse at 85% 80%, rgba(229, 151, 197, 0.2), transparent 38%),
+    var(--gradient-hero);
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 680px;
+  margin: auto;
+  text-align: center;
+}
+
+.home-orb {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(2px);
+}
+
+.home-orb-one {
+  top: -180px;
+  right: -130px;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(190, 148, 237, 0.34), transparent 68%);
+}
+
+.home-orb-two {
+  bottom: -180px;
+  left: -130px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(230, 116, 174, 0.25), transparent 68%);
+}
+
+.home-orb-three {
+  top: 40%;
+  left: 35%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.55), transparent 70%);
+}
+
+/* Large, subtle name animation in the background */
+.floating-name-layer {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.floating-name-layer span {
+  position: absolute;
+  white-space: nowrap;
+  font-family: var(--font-script);
+  font-size: clamp(100px, 19vw, 230px);
+  color: rgba(172, 105, 190, 0.075);
+  animation: nameDrift 13s ease-in-out infinite alternate;
+}
+
+.floating-name-layer span:nth-child(1) {
+  top: 8%;
+  left: -8%;
+}
+
+.floating-name-layer span:nth-child(2) {
+  top: 48%;
+  right: -10%;
+  animation-delay: -5s;
+  color: rgba(217, 79, 145, 0.065);
+}
+
+.floating-name-layer span:nth-child(3) {
+  bottom: -8%;
+  left: 15%;
+  animation-delay: -8s;
+}
+
+@keyframes nameDrift {
+  from {
+    transform: translate3d(-12px, 8px, 0) rotate(-5deg);
+  }
+  to {
+    transform: translate3d(20px, -18px, 0) rotate(4deg);
+  }
+}
+
+/* Floating decorations */
+.home-petal {
+  position: absolute;
+  z-index: 1;
+  color: rgba(183, 92, 165, 0.55);
+  font-size: clamp(18px, 3vw, 29px);
+  pointer-events: none;
+  user-select: none;
+  animation: petalFloat 5s ease-in-out infinite;
+}
+
+@keyframes petalFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-8deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-18px) rotate(12deg);
+    opacity: 0.85;
+  }
+}
+
+/* Birthday date badge */
+.birthday-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+  padding: 10px 19px;
+  border: 1px solid rgba(149, 99, 199, 0.2);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.66);
+  box-shadow: 0 8px 28px rgba(112, 72, 139, 0.08);
+  color: var(--color-text-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.birthday-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 4px rgba(217, 79, 145, 0.12);
+}
+
+.pill-divider {
+  color: var(--color-accent);
+  font-size: 10px;
+}
+
+/* Main birthday message */
+.home-script {
+  margin-bottom: 12px;
+  color: var(--color-accent);
+  font-family: var(--font-script);
+  font-size: clamp(23px, 4vw, 32px);
+}
+
+.home-headline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 5px;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(44px, 8vw, 76px);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.home-headline em {
+  color: var(--color-primary);
+  font-weight: 400;
+}
+
+/* Recipient's name */
+.home-name-wrap {
+  position: relative;
+  display: inline-block;
+  margin: 4px auto 14px;
+  padding: 0 28px;
+}
+
+.home-name {
+  position: relative;
+  color: #c43e83;
+  font-family: var(--font-script);
+  font-size: clamp(64px, 12vw, 108px);
+  font-weight: 400;
+  line-height: 1.2;
+  text-shadow: 0 7px 24px rgba(196, 62, 131, 0.13);
+  animation: nameGlow 4s ease-in-out infinite;
+}
+
+@keyframes nameGlow {
+  0%, 100% {
+    text-shadow: 0 7px 24px rgba(196, 62, 131, 0.12);
+  }
+  50% {
+    text-shadow: 0 7px 32px rgba(196, 62, 131, 0.3);
+  }
+}
+
+.home-name-sparkle {
+  position: absolute;
+  color: #d94f91;
+  font-size: 24px;
+  animation: sparkle 2.5s ease-in-out infinite;
+}
+
+.sparkle-one {
+  top: 15%;
+  left: 0;
+}
+
+.sparkle-two {
+  right: 0;
+  bottom: 15%;
+  animation-delay: 1s;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(0.8) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(35deg);
+  }
+}
+
+/* Decorative divider */
+.home-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  max-width: 260px;
+  margin: 10px auto 18px;
+}
+
+.home-divider > span:not(.home-divider-flower) {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(149, 99, 199, 0.5));
+}
+
+.home-divider > span:last-child {
+  background: linear-gradient(90deg, rgba(149, 99, 199, 0.5), transparent);
+}
+
+.home-divider-flower {
+  color: var(--color-accent);
+  font-size: 20px;
+}
+
+.home-dedication {
+  max-width: 450px;
+  margin: 0 auto 28px;
+  color: var(--color-text-muted);
+  font-family: var(--font-display);
+  font-size: clamp(17px, 3vw, 21px);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* Age badge */
+.age-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 154px;
+  height: 154px;
+  margin: 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #a77bd6 0%, #d94f91 100%);
+  box-shadow:
+    0 14px 35px rgba(169, 83, 157, 0.28),
+    inset 0 2px 10px rgba(255, 255, 255, 0.25);
+  color: white;
+  animation: ageFloat 4s ease-in-out infinite;
+}
+
+.age-card::before {
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 50%;
+  content: '';
+}
+
+.age-card-top {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  opacity: 0.9;
+  text-transform: uppercase;
+}
+
+.age-card-number {
+  margin: 1px 0;
+  font-family: var(--font-display);
+  font-size: 66px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.age-card-bottom {
+  font-size: 9px;
+  letter-spacing: 0.4px;
+  opacity: 0.9;
+}
+
+.age-card-star {
+  position: absolute;
+  top: 20px;
+  right: 23px;
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+@keyframes ageFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.home-footer-note {
+  margin-top: 24px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.home-footer-note span {
+  color: var(--color-accent);
+}
+
+/* ============================================
+   MOBILE RESPONSIVENESS
+   ============================================ */
+
+@media (max-width: 600px) {
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .home-page {
+    align-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    min-height: 100dvh;
+    padding: 48px 20px 55px;
+  }
+
+  .home-content {
+    max-width: 100%;
+  }
+
+  .birthday-pill {
+    gap: 8px;
+    margin-bottom: 24px;
+    padding: 9px 14px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .home-script {
+    font-size: 25px;
+  }
+
+  .home-headline {
+    font-size: clamp(42px, 11vw, 58px);
+  }
+
+  .home-name-wrap {
+    padding: 0 20px;
+  }
+
+  .home-name {
+    font-size: clamp(64px, 17vw, 88px);
+  }
+
+  .home-name-sparkle {
+    font-size: 18px;
+  }
+
+  .home-dedication {
+    max-width: 310px;
+    margin-bottom: 26px;
+    font-size: 18px;
+  }
+
+  .age-card {
+    width: 140px;
+    height: 140px;
+  }
+
+  .age-card-number {
+    font-size: 59px;
+  }
+
+  .floating-name-layer span {
+    font-size: 120px;
+  }
+
+  .home-orb-one {
+    width: 300px;
+    height: 300px;
+  }
+
+  .home-orb-two {
+    width: 330px;
+    height: 330px;
+  }
+}
+
+@media (max-width: 360px) {
+  .home-page {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .home-headline {
+    font-size: 40px;
+  }
+
+  .home-name {
+    font-size: 60px;
+  }
+
+  .birthday-pill {
+    font-size: 8px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+}
