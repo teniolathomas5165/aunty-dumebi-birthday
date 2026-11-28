@@ -161,7 +161,7 @@ Happy Birthday, Aunty!`
     id: 1,
     name: "Naomi",
     photo: "",
-    note:``
+    note:`Happy birthday aunt Dumebi thank you for all that you have done may God continue to bless you and your family, you are loved aunt!!`
   },
   {
     id: 1,
@@ -177,15 +177,15 @@ Happy Birthday, Aunty!`
   },
   {
     id: 1,
-    name: "",
+    name: "Unc Andrew",
     photo: "",
     note:``
   },
   {
     id: 1,
-    name: "",
+    name: "Ife.O",
     photo: "",
-    note:``
+    note:`Happy birthday aunty dume! Thank you for all the years you’ve put in to my siblings and I and for your constant guidance as weve grown up I wish you all the best and many many more years`
   },
   {
     id: 1,

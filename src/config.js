@@ -24,7 +24,7 @@ export const config = {
     subtitle:   "A little something made with love 💜",
     line1:      "You deserve",
     line2:      "the whole world",
-    dedication: "From Nieces & Nephews ",
+    dedication: "From Nieces & Nephews and the entire family ",
   },
 
   // ── TABS ───────────────────────────────────────────────────
@@ -90,12 +90,17 @@ export const config = {
     { src: "https://i.imgur.com/XMBX69l.jpeg", caption: "" },
     { src: "https://i.imgur.com/WRImTkk.jpeg", caption: "" },
     { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
-    { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
     { src: "https://i.imgur.com/TbbAUnn.jpeg", caption: "" },
     { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
     { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
     { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
      { src: "https://i.imgur.com/GmQC0ws.jpeg", caption: "" },
+      { src: "https://i.imgur.com/Wo3Rc89.jpeg", caption: "" },
+      { src: "https://i.imgur.com/POcmOGB.jpeg", caption: "" },
+       { src: "https://i.imgur.com/TJEkF3k.jpeg", caption: "" },
+        { src: "https://i.imgur.com/pZXnDfi.jpeg", caption: "" },
+         
+
 
     
   ],
