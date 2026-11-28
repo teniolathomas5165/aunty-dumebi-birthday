@@ -131,35 +131,47 @@ Thank you for your love and kindness towards me. I appreciate and love you ma�
     id: 1,
     name: "Aunt JoeJoe ",
     photo: "",
-    note:``
+    note:`Happy 47th birthday to my wonderful sister! ❤️
+As you step into this beautiful new chapter, may the Lord take you to greater heights, bless you with abundant wealth, good health, peace of mind and unending joy. May every door you have been knocking on open unto you, and may favour, breakthroughs and divine blessings locate you in every area of your life.
+May your days be filled with laughter, your heart with contentment, and your home with endless happiness. May God continue to strengthen you, guide your steps and reward you for all the love and kindness you have shown to those around you.
+Above all, may the Almighty preserve your life in good health and happiness, and may you live to see your children’s children, celebrate their successes and witness generations of blessings, all in Jesus’ mighty name. Amen.
+Happy 47th birthday, my dear sister. Greater heights, greater wealth and greater testimonies await you! 🎂�`
   },
   {
     id: 1,
-    name: "",
+    name: "Ify",
+    photo: "",
+    note:`Happy Birthday to my dearest Aunty Dumebi! ❤️🎂
+
+I feel truly blessed to have you as part of my life. You are not just my aunty; you are family, and family is something I hold very close to my heart. We may not see each other regularly or get to express it all the time, but please know that distance and time can never change how important you are to me. You will always have a special place in my heart, and I genuinely cherish you.
+
+My prayer is that God continues to keep you in good health, happiness, and peace. May He grant your heart's desires, bless you beyond your expectations, and fill this new chapter of your life with endless reasons to smile.
+
+I love you, Aunty Dumebi. Never forget how special and important you are to me. May God continue to preserve you for us.
+
+Happy Birthday, Aunty!`
+  },
+  {
+    id: 1,
+    name: "Sir Rote",
+    photo: "",
+    note:`Happy birthday, DuDu! ❤️ Wishing you long life, prosperity, good health, endless happiness and success in all your endeavours. May this new chapter bring you beautiful opportunities, greater achievements and countless reasons to smile. May God bless and guide you always. Have a wonderful birthday celebration! �`
+  },
+  {
+    id: 1,
+    name: "Naomi",
     photo: "",
     note:``
   },
   {
     id: 1,
-    name: "",
+    name: "Ekene.O",
     photo: "",
     note:``
   },
   {
     id: 1,
-    name: "",
-    photo: "",
-    note:``
-  },
-  {
-    id: 1,
-    name: "",
-    photo: "",
-    note:``
-  },
-  {
-    id: 1,
-    name: "",
+    name: "Olu.Amatokwu",
     photo: "",
     note:``
   },
