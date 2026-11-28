@@ -3,6 +3,74 @@ import React, { useState } from 'react';
 import { people } from '../data/people';
 import { config } from '../config';
 
+function FloralCorner({ position = 'topLeft', large = false }) {
+  const positions = {
+    topLeft: { top: 0, left: 0 },
+    topRight: { top: 0, right: 0, transform: 'scaleX(-1)' },
+    bottomLeft: { bottom: 0, left: 0, transform: 'scaleY(-1)' },
+    bottomRight: {
+      bottom: 0,
+      right: 0,
+      transform: 'scale(-1)',
+    },
+  };
+
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      aria-hidden="true"
+      style={{
+        ...styles.flowerCorner,
+        ...positions[position],
+        width: large ? 105 : 62,
+        height: large ? 105 : 62,
+        opacity: large ? 0.55 : 0.72,
+      }}
+    >
+      <path
+        d="M8 8 C25 25, 28 42, 48 52 S72 70, 88 92"
+        fill="none"
+        stroke="#a99acb"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+
+      <path
+        d="M25 29 C12 20, 12 12, 12 12 C27 14, 33 22, 25 29"
+        fill="#c7b6df"
+      />
+
+      <path
+        d="M48 52 C36 42, 35 34, 35 34 C50 37, 56 45, 48 52"
+        fill="#d8c3e8"
+      />
+
+      <path
+        d="M70 73 C59 63, 58 56, 58 56 C72 59, 78 67, 70 73"
+        fill="#c7b6df"
+      />
+
+      <g transform="translate(25 25)">
+        <circle cx="0" cy="-9" r="7" fill="#c8b5e4" />
+        <circle cx="8" cy="-3" r="7" fill="#d9c5ed" />
+        <circle cx="5" cy="7" r="7" fill="#c8b5e4" />
+        <circle cx="-5" cy="7" r="7" fill="#e2d1f0" />
+        <circle cx="-8" cy="-3" r="7" fill="#c8b5e4" />
+        <circle cx="0" cy="0" r="4" fill="#e9c99b" />
+      </g>
+
+      <g transform="translate(65 68)">
+        <circle cx="0" cy="-8" r="6" fill="#e7b8ce" />
+        <circle cx="7" cy="-2" r="6" fill="#f0c9d9" />
+        <circle cx="4" cy="6" r="6" fill="#e7b8ce" />
+        <circle cx="-5" cy="6" r="6" fill="#f0c9d9" />
+        <circle cx="-7" cy="-2" r="6" fill="#e7b8ce" />
+        <circle cx="0" cy="0" r="3.5" fill="#e9c99b" />
+      </g>
+    </svg>
+  );
+}
+
 export default function NotesTab() {
   const [selected, setSelected] = useState(null);
 
@@ -33,7 +101,8 @@ export default function NotesTab() {
 
   const selectedColor =
     pastelColors[
-      (selectedIndex >= 0 ? selectedIndex : 0) % pastelColors.length
+      (selectedIndex >= 0 ? selectedIndex : 0) %
+        pastelColors.length
     ];
 
   return (
@@ -59,11 +128,13 @@ export default function NotesTab() {
                 style={{
                   ...styles.card,
                   borderColor: color + '55',
-                  boxShadow: `0 5px 18px ${color}18`,
+                  boxShadow: `0 5px 18px ${color}25`,
                 }}
               >
-                {/* Birthday watermark */}
-                <span style={{ ...styles.watermark, color }}>
+                <FloralCorner position="topLeft" />
+                <FloralCorner position="bottomRight" />
+
+                <span style={styles.watermark}>
                   HAPPY
                   <br />
                   47
@@ -102,7 +173,12 @@ export default function NotesTab() {
                     {person.note.length > 50 ? '...' : ''}
                   </span>
 
-                  <span style={{ ...styles.readMore, color }}>
+                  <span
+                    style={{
+                      ...styles.readMore,
+                      color,
+                    }}
+                  >
                     Tap to read 💌
                   </span>
                 </span>
@@ -112,7 +188,6 @@ export default function NotesTab() {
         </div>
       </div>
 
-      {/* Full note popup */}
       {selected && (
         <div
           style={styles.modalOverlay}
@@ -123,6 +198,11 @@ export default function NotesTab() {
             onClick={(e) => e.stopPropagation()}
             className="animate-fadeIn"
           >
+            <FloralCorner position="topLeft" large />
+            <FloralCorner position="topRight" large />
+            <FloralCorner position="bottomLeft" large />
+            <FloralCorner position="bottomRight" large />
+
             <button
               style={styles.closeBtn}
               onClick={() => setSelected(null)}
@@ -240,7 +320,7 @@ const styles = {
   card: {
     position: 'relative',
     overflow: 'hidden',
-    background: 'linear-gradient(145deg, #ffffff, #fbf8ff)',
+    background: 'linear-gradient(145deg, #fffefe, #f8f4ff)',
     border: '1px solid',
     borderRadius: 18,
     padding: '20px 12px 16px',
@@ -256,6 +336,12 @@ const styles = {
     fontFamily: 'inherit',
   },
 
+  flowerCorner: {
+    position: 'absolute',
+    zIndex: 0,
+    pointerEvents: 'none',
+  },
+
   watermark: {
     position: 'absolute',
     right: -8,
@@ -266,6 +352,7 @@ const styles = {
     lineHeight: 0.9,
     letterSpacing: 2,
     opacity: 0.10,
+    color: '#a88bd2',
     transform: 'rotate(-12deg)',
     pointerEvents: 'none',
     textAlign: 'right',
@@ -347,7 +434,12 @@ const styles = {
   },
 
   modal: {
-    background: 'rgba(255,255,255,0.98)',
+    background: `
+      radial-gradient(circle at 12% 15%, rgba(218,190,230,0.16), transparent 25%),
+      radial-gradient(circle at 88% 85%, rgba(237,190,207,0.18), transparent 28%),
+      #fff9ed
+    `,
+    border: '1px solid #eadcc9',
     borderRadius: 24,
     maxWidth: 460,
     width: '100%',
@@ -359,7 +451,9 @@ const styles = {
   },
 
   modalContent: {
-    padding: '42px 24px 28px',
+    position: 'relative',
+    zIndex: 1,
+    padding: '48px 24px 28px',
     maxHeight: 'calc(100vh - 32px)',
     overflowY: 'auto',
     boxSizing: 'border-box',
@@ -424,7 +518,7 @@ const styles = {
   noteBubble: {
     position: 'relative',
     overflow: 'hidden',
-    background: 'linear-gradient(145deg, #faf6ff, #fff8fc)',
+    background: 'linear-gradient(145deg, #fffdf7, #fff8f2)',
     border: '1px solid',
     borderRadius: 18,
     padding: '24px 20px',
