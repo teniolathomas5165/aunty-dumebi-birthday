@@ -167,13 +167,13 @@ Happy Birthday, Aunty!`
     id: 1,
     name: "Ekene.O",
     photo: "",
-    note:``
+    note:`Happy 47th birthday to my wonderful Aunt Dume! ❤️ You are such a beautiful blessing to our family, and I pray that this new age brings you peace, happiness and countless reasons to smile. May God continue to uplift you, grant you your heart’s desires and surround you with His endless love and favour. May your life be filled with beautiful testimonies, and may you live long enough to enjoy the fruits of all your labour. I love and appreciate you dearly, Aunty. Happy birthday!`
   },
   {
     id: 1,
     name: "Olu.Amatokwu",
     photo: "",
-    note:``
+    note:`Happy birthday, Aunty Dume! 🥳🎂 I love you so much! May God bless you, keep you happy and give you plenty of money Wishing you many more birthdays and lots of cake!`
   },
   {
     id: 1,
