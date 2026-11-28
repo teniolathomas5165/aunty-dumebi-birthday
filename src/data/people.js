@@ -63,7 +63,7 @@ export const people = [
   },
   {
     id: 1,
-    name: "",
+    name: "Flourish",
     photo: "",
     note:``
   },

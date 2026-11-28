@@ -79,21 +79,27 @@ export const config = {
   // Format: { src: "https://i.imgur.com/XXXXX.jpg", caption: "optional" }
   gallery: [
    
-    { src: "https://i.imgur.com/ojAlc0a.jpeg", caption: "" },
-    { src: "https://i.imgur.com/rRRyLxr.jpeg", caption: "" },
-    { src: "https://i.imgur.com/EJWCFqr.jpeg", caption: "" },
-    { src: "https://i.imgur.com/6PxEgV4.jpeg", caption: "" },
-    { src: "https://i.imgur.com/TXHseDQ.jpeg", caption: "" },
-    { src: "https://i.imgur.com/EoRgifn.jpeg", caption: "" },
-    { src: "https://i.imgur.com/vEmp1s7.jpeg", caption: "" },
-     { src: "https://i.imgur.com/OvltIqI.jpeg", caption: "" },
-    { src: "https://i.imgur.com/nmD6hAd.jpeg", caption: "" },
-    { src: "https://i.imgur.com/IOArxU6.jpeg", caption: "" },
-    { src: "https://i.imgur.com/qpcB7dr.jpeg", caption: "" },
-     { src: "https://i.imgur.com/1m9ACA0.jpeg", caption: "" },
-    { src: "https://i.imgur.com/YicoOmq.jpeg", caption: "" },
-    { src: "https://i.imgur.com/RDnax54.jpeg", caption: "" },
-
+    { src: "https://i.imgur.com/mWhRtDT.jpeg", caption: "" },
+    { src: "https://i.imgur.com/WpnblTg.jpeg", caption: "" },
+    { src: "https://i.imgur.com/0AyXGI0.jpeg", caption: "" },
+    { src: "https://i.imgur.com/aIKUz63.jpeg", caption: "" },
+    { src: "https://i.imgur.com/EIKdmcv.jpeg", caption: "" },
+    { src: "https://i.imgur.com/HAphBWF.jpeg", caption: "" },
+    { src: "https://i.imgur.com/xyZ7fQO.jpeg", caption: "" },
+     { src: "https://i.imgur.com/DpeiA2I.jpeg", caption: "" },
+    { src: "https://i.imgur.com/XMBX69l.jpeg", caption: "" },
+    { src: "https://i.imgur.com/WRImTkk.jpeg", caption: "" },
+    { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
+    { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
+    { src: "https://i.imgur.com/TbbAUnn.jpeg", caption: "" },
+    { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
+    { src: "https://i.imgur.com/KuDBNA2.jpeg", caption: "" },
+    { src: "https://i.imgur.com/TiSPZt8.jpeg", caption: "" },
+    { src: "", caption: "" },
+     { src: "", caption: "" },
+    { src: "", caption: "" },
+    { src: "", caption: "" },
+    
   ],
 
 };
