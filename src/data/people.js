@@ -161,7 +161,7 @@ Happy Birthday, Aunty!`
     id: 1,
     name: "Naomi",
     photo: "",
-    note:`Happy birthday aunt Dumebi thank you for all that you have done may God continue to bless you and your family, you are loved aunt!!`
+    note:`Happy birthday Aunty Dumebi. Long life and prosperityyyy💕 wishing you the best life has to offerrrr. Thank you so much for everything you do for us. May the Lord give you everything your heart desires, on Jesus name.`
   },
   {
     id: 1,
@@ -189,9 +189,19 @@ Happy Birthday, Aunty!`
   },
   {
     id: 1,
-    name: "",
+    name: "Nonso",
     photo: "",
-    note:``
+    note:`Happy Birthday, my beautiful Auntie Dumebi! ❤️
+
+I just want you to know how grateful I am to have you as my auntie. I know I don’t call as often as I should, but I promise to do better because you deserve all the love and attention in the world.
+
+Please always know that I love you so much, and I will always pray for you and wish you nothing but the very best in life. You have always been there for me and my family, and I want you to know that I never take your love, kindness, and support for granted. We are truly blessed to have you in our lives.
+
+As you celebrate this beautiful new age, I pray that God grants all the desires of your heart, blesses you beyond your expectations, and continues to keep you and your family under His divine protection. May He fill your life with everlasting happiness, good health, peace, love, and countless reasons to smile. May this new year of your life bring you everything beautiful that you deserve.
+
+I love you so much, Auntie, and I pray that you have the most wonderful birthday filled with love, laughter, and all the things that make you happy.
+
+Happy Birthday once again, my darling Auntie! May God continue to bless you abundantly. ❤️🙏🏽`
   },
  
 ];
