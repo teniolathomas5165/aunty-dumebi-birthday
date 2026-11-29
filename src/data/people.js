@@ -67,9 +67,9 @@ Forever Gbolu ❤️`
     id: 1,
     name: "Teni",
     photo: "",
-    note:`Happy Birthday in advance to my beautiful Aunty Dumebi ❤️🎂
+    note:`Happy Birthday to my beautiful Aunty Dumebi ❤️🎂
 
-As you celebrate another beautiful year tomorrow, I pray that God blesses you abundantly and continues to surround you with His love, grace, and favour. May this new age bring you countless reasons to smile, answered prayers, open doors, divine breakthroughs, and blessings beyond your expectations.
+As you celebrate another beautiful year , I pray that God blesses you abundantly and continues to surround you with His love, grace, and favour. May this new age bring you countless reasons to smile, answered prayers, open doors, divine breakthroughs, and blessings beyond your expectations.
 
 Thank you for always giving me advice, caring for me, and constantly guiding me towards the right path. Your words, love, and support mean so much to me, and I am genuinely grateful to have you in my life. You have been such a wonderful woman, and I pray that God rewards you for every good thing you do for us.
 
