@@ -78,6 +78,8 @@ export const config = {
   // Add Imgur direct links (ending in .jpg/.png)
   // Format: { src: "https://i.imgur.com/XXXXX.jpg", caption: "optional" }
   gallery: [
+
+     { src: "https://i.imgur.com/U2xGhLw.jpeg", caption: "" },
    
     { src: "https://i.imgur.com/mWhRtDT.jpeg", caption: "" },
     { src: "https://i.imgur.com/WpnblTg.jpeg", caption: "" },
