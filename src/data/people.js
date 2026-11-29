@@ -177,9 +177,25 @@ Happy Birthday, Aunty!`
   },
   {
     id: 1,
+    name: "Big Mummy ChoCho",
+    photo: "",
+    note:`Happy birthday to my Dumebi! ❤️I pray this new chapter brings you endless happiness, growth, success and everything your heart desires. Watching you grow into the young woman you are today makes me so proud, and I hope you never forget how much you are loved. No matter how old we get, you’ll always be my sister, and I’ll always be rooting for you, protecting you and cheering you on. I pray life is always kind to you and that you never have to doubt how special you are. I love you so much, Dumebi. Enjoy your day, my girl! ❤️`
+  },
+   {
+    id: 1,
     name: "Unc Andrew",
     photo: "",
-    note:``
+    note:`Happy Birthday Dume 🎂❤️
+I decree over your new year: Good health is yours. Peace will reign in your marriage. Your children are blessed and will be a source of joy.
+Doors you never prayed for will open. You will not lack. You will not cry in sorrow. Favour will follow you everywhere.
+We love you, Dume. Enjoy your day.
+From your brother who loves you  always.`
+  },
+   {
+    id: 1,
+    name: "Aunt Isioma",
+    photo: "",
+    note:`Happy birthday 🎂 my sister, On this special day ,I pray God blesses you with long life, good health, favor and happiness. May all your dreams come true in Jesus name. You deserve the best ❤️ uuuu`
   },
   {
     id: 1,
